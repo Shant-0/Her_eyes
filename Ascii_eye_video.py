@@ -6,11 +6,9 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 
-# ============================================================
 # CONFIGURATION
-# ============================================================
 
-INPUT_FILENAME = "Your Video File Name"
+INPUT_FILENAME = "my_video.mp4"
 OUTPUT_FILENAME = "ascii_eyes_color.mp4"
 
 ASCII_WIDTH = 150
@@ -31,9 +29,7 @@ INPUT_VIDEO = BASE_DIR / INPUT_FILENAME
 OUTPUT_VIDEO = BASE_DIR / OUTPUT_FILENAME
 
 
-# ============================================================
 # FONT DETECTION
-# ============================================================
 
 def get_monospace_font(size):
 
@@ -71,9 +67,7 @@ def get_monospace_font(size):
         return ImageFont.load_default()
 
 
-# ============================================================
 # BUILD ASCII CHARACTER ATLAS
-# ============================================================
 
 def build_char_atlas(font):
 
@@ -113,9 +107,7 @@ def build_char_atlas(font):
     return atlas
 
 
-# ============================================================
 # FRAME PROCESSING
-# ============================================================
 
 def frame_to_color_ascii_fast(frame, atlas):
 
@@ -281,9 +273,7 @@ def frame_to_color_ascii_fast(frame, atlas):
     ).astype(np.uint8)
 
 
-# ============================================================
 # MAIN VIDEO PROCESSING
-# ============================================================
 
 def main():
 
@@ -422,9 +412,7 @@ def main():
     print(f"Saved to: {OUTPUT_VIDEO}\n")
 
 
-# ============================================================
 # ENTRY POINT
-# ============================================================
 
 if __name__ == "__main__":
 
