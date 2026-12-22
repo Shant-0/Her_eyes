@@ -26,7 +26,9 @@ Works on:
 ASCII_Video/
 │
 ├── Ascii_eye_video.py
+
 ├── README.md
+
 └── my_video.mp4
 
 ## IMPORTANT: Set Your Original Video Filename
